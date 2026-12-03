@@ -1,5 +1,7 @@
 # Windows Memory Forensics
 
+> **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/dfir/windows-memory-forensics). This repository preserves the original illustrated report and its history.
+
 **Independent LetsDefend learning portfolio · Kadir Oruç**
 
 Volatile evidence analysis. This repository documents an authorised training exercise, not a production incident or professional engagement.
